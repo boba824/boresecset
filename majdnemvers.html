@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Szabó Ernő Majdnem vers című kötetének versei és a szerző saját illusztrációi.">
 <link rel="canonical" href="https://www.boresecset.hu/majdnemvers.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <title>Majdnem vers – Szabó Ernő versei | Bor, ecset és fakanál</title>
@@ -65,31 +68,52 @@ gtag('consent', 'default', {
 <!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PKW67TJ4"
 height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <header class="site-header">
-  <div class="grid-container" id="header-container">
-    <div class="portrait">
-      <picture><source srcset="images/avif/ex_libris_erno.avif" type="image/avif"><img src="images/ex_libris_erno.jpg" alt="Szabó Ernő ex librise" width="907" height="1126" decoding="async"></picture>
-    </div>
-    <div class="logo">
+  <div class="top-logo">
+    <a href="index.html" aria-label="Bor, ecset és fakanál – Kezdőlap">
       <picture><source srcset="images/avif/logo.avif" type="image/avif"><img src="images/logo.png" alt="Bor, ecset és fakanál" width="600" height="362" decoding="async" fetchpriority="high"></picture>
-    </div>
-    <div class="poem">
-      <p>Maczó János: Érdemes élni<br>- Szabó Ernőnek -<br><br><q>Piktorok közt a legjobb szakács</q> -<br>Mondják rólad, s nem csak a barát.<br><q>Szakácsok közt a legjobb piktor</q> -<br>Mondatja nem csak a szekszárdi bor.<br><br><q>Ha egy embernek lesz szebb a világ</q><br>- Állítod Ernő - azáltal, amit tettél,<br>Erre veled együtt mondom: Így igaz!<br><br>Általad gazdag, nélküled nagyon szegény<br>Ez a jobb sorsra érdemes emberlét!</p>
-    </div>
+    </a>
   </div>
-  <nav class="navbar" aria-label="Fő navigáció">
-    <ul class="nav">
+</header>
+<nav class="navbar" aria-label="Fő navigáció">
+  <ul class="nav">
       <li><a href="index.html">Kezdőlap</a></li>
       <li><a href="abor.html">A bor</a></li>
       <li class="current"><a href="majdnemvers.html" aria-current="page">Majdnem vers</a></li>
       <li><a href="gallery.html">Galéria</a></li>
       <li><a href="bibliography.html">Bibliográfia</a></li>
       <li><a href="media.html">Média</a></li>
-    </ul>
-  </nav>
-</header>
+  </ul>
+</nav>
 
-<main>
-<div class="grid-container" id="tworows-container">
+<main class="poems-page">
+  <details class="poem-index">
+    <summary>Tartalomjegyzék – versek (22)</summary>
+    <ol>
+      <li><a href="#vers-1">A jog</a></li>
+      <li><a href="#vers-2">Emberek</a></li>
+      <li><a href="#vers-3">Magyar vagyok</a></li>
+      <li><a href="#vers-4">Mindenható</a></li>
+      <li><a href="#vers-5">Örök jövő</a></li>
+      <li><a href="#vers-6">Clown</a></li>
+      <li><a href="#vers-7">Tegnap, ma, holnap</a></li>
+      <li><a href="#vers-8">Az élet</a></li>
+      <li><a href="#vers-9">A vég</a></li>
+      <li><a href="#vers-10">Életmű</a></li>
+      <li><a href="#vers-11">Szerelem</a></li>
+      <li><a href="#vers-12">Vágy</a></li>
+      <li><a href="#vers-13">Szüleim</a></li>
+      <li><a href="#vers-14">Számadás</a></li>
+      <li><a href="#vers-15">A világ</a></li>
+      <li><a href="#vers-16">Csak te vagy</a></li>
+      <li><a href="#vers-17">Bordal</a></li>
+      <li><a href="#vers-18">Mi ez a táj</a></li>
+      <li><a href="#vers-19">Ínyenc Klub</a></li>
+      <li><a href="#vers-20">Színek</a></li>
+      <li><a href="#vers-21">Álmodozás</a></li>
+      <li><a href="#vers-22">Kérdés</a></li>
+    </ol>
+  </details>
+<div class="grid-container book-spread" id="tworows-container">
 
 	  <div class="leftcol">
 		<p class="book-author">Szabó Ernő</p>
@@ -109,7 +133,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  <div class="leftcol"><picture><source srcset="images/avif/mvers_illu1.avif" type="image/avif"><img src="images/mvers_illu1.jpg" alt="Szabó Ernő illusztrációja a Majdnem vers kötetből – 1. kép" loading="lazy" class="illu-half" width="871" height="1719" decoding="async"></picture></div>
 
 	  <div class="rightcol">
-	  <h2 class="poem-title">A jog</h2>
+	  <h2 class="poem-title" id="vers-1">A jog</h2>
 	  <p class="vers">
 	  	Jogomnak kell lenni ahhoz,<br>hogy megszülessem,<br>ha voltak, akik engem akartak.
 	  	<br>Jogomnak kell lenni ahhoz,<br>hogy akit választottam és választott,<br>szeressem megtartani őt, amíg lehet.
@@ -123,7 +147,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  </div>
 
 	  <div class="leftcol">
-	  <h2 class="poem-title">Emberek</h2>
+	  <h2 class="poem-title" id="vers-2">Emberek</h2>
 	  <p class="vers">
 	    Üzenet egy választott lénynek a Galaxisba:<br>Az Emberek<br>egy élő őslény leszármazottai;<br>táplálkozásuk szokásos: mindent megesznek, egymást is.
 	  	<br>Általában értelmesek,<br>alkalmazkodó képességük megfelelő,<br>idomításuk lehetséges.
@@ -139,14 +163,14 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 
 	  <div class="leftcol"><picture><source srcset="images/avif/mvers_illu3.avif" type="image/avif"><img src="images/mvers_illu3.jpg" alt="Szabó Ernő illusztrációja a Majdnem vers kötetből – 3. kép" loading="lazy" class="illu-half" width="1152" height="2722" decoding="async"></picture></div>
 	  <div class="rightcol">
-	  <h2 class="poem-title">Magyar vagyok</h2>
+	  <h2 class="poem-title" id="vers-3">Magyar vagyok</h2>
 	  <p class="vers">
 	  	Büszke elődöm, magyar büszkeségem,<br>meg-nem-alkuvó sértődésedet<br>már hiába hívja napos táj, berek,<br>bennem most is felbuzogva érzem.
 	  	<br>Hazánk: e másvilág, ez ó- és újhitű,<br>a régi benne az, amit nem szerettünk,<br>az új még nem érett meg bennünk,<br>sorsunk dátumán csak ez új keletű.
 	  	<br>Nemzeti sorsunk Pannóniához kötve:<br>eredet ez még a gondolkodásban,<br>vagy előőrsök leszünk egy új világban,<br>mit szellemünk emel, mert a test gyönge.
 	  	<br>Magyarok vagyunk, szégyellnünk miért kell?<br>A Duna mellett ezer éve éltünk,<br>sok nemzetség vérébe folyt a vérünk,<br>hát ily hosszú kort még ki ért el?
 	  </p><br>
-	  <h2 class="poem-title">Mindenható</h2>
+	  <h2 class="poem-title" id="vers-4">Mindenható</h2>
 	  <p class="vers">
 	    Én széparcú Istenem,<br>nekem rossz szemű emberek<br>oktalan érvekkel győzködnek,<br>gúzsbakötnek és rám kiáltanak.
 		<br>Ó, Istenem, Te Mindenható,<br>őszintén szerető, megbocsátó<br>utólért utolsó menedékem,<br>sötét éveim szövétneke,<br>tegyed vállamra a kezed!
@@ -154,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  </div>
 
 	  <div class="leftcol">
-	  <h2 class="poem-title">Örök jövő</h2>
+	  <h2 class="poem-title" id="vers-5">Örök jövő</h2>
 	  <p class="vers">
 	    Most már csak a jövőnek élek,<br>ti kedves halottak, csak nyugodjatok,<br>hogy a menny szürkesége fenn<br>éltetek szürke éveire ne szakadjon.
 		<br>Megtámasztom a fákkal és kezeimmel<br>a szörnyű valóságot<br>a valóságos halált,<br>amely az életről innen<br>lehunyt szemetekbe tekint<br>és nem készül már dermedt pilláitok alá<br>féynt lopni fagyott jelenetekbe.<br>
@@ -162,7 +186,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 		<br>Hányszor kívántam a szabadságot,<br>elnéző megértéseteket, jószagú szigorotokat<br>és tanítóim álmos, fenyegető parancsait.<br>
 		<br>És most lassan egyedül vagyok.<br>Megtámasztom a fákkal, kezeimmel a szürke eget,<br>hogy ránk ne rogyjon,<br>mert már csak a Jövőnek, benne a Ti örök jövőtöknek<br>élek én.
 	  </p><br>
-	  <h2 class="poem-title">Clown</h2>
+	  <h2 class="poem-title" id="vers-6">Clown</h2>
 	  <p class="vers">
 	    Szürke clown-arcom ragyog:<br>trapézon élek - fejjel lefelé.<br>Te vagy az elszökött napsugár,<br>lényed elillant meleg,
 	    <br>és mégis, milyen különös,<br>Te vagy a háló,<br>amely mindig felfogja zuhanásom.
@@ -173,12 +197,12 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  <div class="leftcol"><picture><source srcset="images/avif/mvers_illu5.avif" type="image/avif"><img src="images/mvers_illu5.jpg" alt="Szabó Ernő illusztrációja a Majdnem vers kötetből – 5. kép" loading="lazy" class="illu-half" width="1070" height="2671" decoding="async"></picture></div>
 
 	  <div class="rightcol">
-	  <h2 class="poem-title">Tegnap, ma, holnap</h2>
+	  <h2 class="poem-title" id="vers-7">Tegnap, ma, holnap</h2>
 	  <p class="vers">
 	    Tegnapjaim darabjait rakosgatom:<br>kihúzom fiókjait,<br>hogy belenézzek a Mába.<br>Emlékeim tört cserepeit összeillesztem,<br>de még hiányzik a tökéletes memória-ragasztóm.
 		<br>Gondolataim borz-ecsetével<br>majd leporolom róluk<br>a rárakódott szennyet és<br>így előbukkan a Mű:<br>a Tegnapom sem volt jobb, mint a Mai,<br>de szebb, mint a Holnapi.
 	  </p><br>
-	  <h2 class="poem-title">Az élet</h2>
+	  <h2 class="poem-title" id="vers-8">Az élet</h2>
 	  <p class="vers">
 	    Azok az érzelmes esték a folyóparton<br>a szomorúfűzökkel és a Holddal. A séta<br>a girbegörbe utcákon.
 		<br>Ma már mindez nemes penész,<br>mint túlérett gyümölcsök egy csendéleten.<br>Vannak soha fel nem sorolható, ésszerű<br>és ésszerűtlen egyszerű kategóriák,<br>mint gyermekkor, szerelem, festés,<br>kutyák, nénikék, ismerősök és így tovább.
@@ -189,12 +213,12 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  </div>
 
 	  <div class="leftcol">
-	  <h2 class="poem-title">A vég</h2>
+	  <h2 class="poem-title" id="vers-9">A vég</h2>
 	  <p class="vers">
 	    Lassan, behízelgőn,<br>túlfinomult férfiassággal,<br>angyali mítoszként,<br>a Legfőbb Kívánság:<br>feloldódni a Mindenségben,
 		<br>Benne, Benned, önmagamban<br>és megőrizni a Legutolsót,<br>a percek fönségét,<br>az igazi nemességet:<br>a szép és fönséges Halált,<br>mely remélem, csak egy rossz álom.
 	  </p><br>
-	  <h2 class="poem-title">Életmű</h2>
+	  <h2 class="poem-title" id="vers-10">Életmű</h2>
 	  <p class="vers">
 	    Nem akarok kötetetekben beszélő,<br>ellenállhatatlanul hömpölygő,<br>az utolsó mondatáig csiszolt és formázott<br>életműveket írni, csak férceket,<br>melyet mindenki lever a kabátjáról,<br>vagy a másikon észrevesz.
 		<br>Az én életművem elfér egy dióhéjban,<br>pillanatfelvételben,<br>egy monológban,<br>rövidre szabott párbeszédben,<br>egy levélben,<br>egyetlen kiáltásban,<br>egyetlen palackban.<br>
@@ -207,13 +231,13 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  <div class="leftcol"><picture><source srcset="images/avif/mvers_illu7.avif" type="image/avif"><img src="images/mvers_illu7.jpg" alt="Szabó Ernő illusztrációja a Majdnem vers kötetből – 7. kép" loading="lazy" class="illu-half" width="1783" height="2710" decoding="async"></picture></div>
 
 	  <div class="rightcol">
-	  <h2 class="poem-title">Szerelem</h2>
+	  <h2 class="poem-title" id="vers-11">Szerelem</h2>
 	  <p class="vers">
 	    Milyen vagy Te? Nem tudom,<br>illetve tudom, hiszem, érzem.<br>Ha csak velem beszélsz, hazug vagy,<br>ha csak látlak, igaz, önálló, dölyftelen.<br>
 		<br>Te vagy a mása a világnak.<br>Ragyogásod betölti lelkem,<br>nem kell több, csak tudjam,<br>hogy ott vagy e térben velem.<br>
 		<br>Az én lantom nem zeng<br>senki dalt, csak lányom penget<br>néha szépeket. Ettől is hallom<br>a nimfák túlvilági énekét.
 	  </p><br>
-	  <h2 class="poem-title">Vágy</h2>
+	  <h2 class="poem-title" id="vers-12">Vágy</h2>
 	  <p class="vers">
 	    De jó szenderegni, hallgatni a<br>csendet, nézni a kék eget,<br>a ragyogó napfényt, gondolni<br>Rád, szerelmes tűzzel perzselni<br>távoli lelkedet.<br>Óh, jöjj közelebb!<br>
 		<br>Álmaim szelíd képe vagy,<br>ébrenlétemnek iszonya.<br>Csak az álmomban vagy az enyém,<br>a valóság oly messze van.<br>Lehet még bízni?<br>Ezért van az élet.
@@ -221,14 +245,14 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  </div>
 
 	  <div class="leftcol">
-	  <h2 class="poem-title">Szüleim</h2>
+	  <h2 class="poem-title" id="vers-13">Szüleim</h2>
 	  <p class="vers">
 	    egytt százötven évet éltek.<br>Anyám szép volt és okos.<br>Apám ezermester és becsületes.<br>A nővérem szorgalmas és hű.<br>A koporsószegig kísérte Őket.<br>Én maradtam tojás és mikulás,<br>karácsonyi és húsvéti látogató.<br>
 		<br>Barátommal az udvaron lévő<br>kútba leengedtük egymást szórakozni.<br>Egyszer délben leszakadt alattam<br>a vödör. Tudtam, hogy apám<br>mindjárt hazajön ebédelni.<br>
 		<br>Nem tudtam, mitől féljek jobban,<br>a vízbe fulladástól vagy apám mentésétől. Kihúzott, átölelt.<br>Bevitt a szobába és úgy megvert, mint szódás a lovát.<br>Hat elemije volt. Nem járt pszichológiára.<br>
 		<br>Tudom, hogy szeretett, féltett és büntetett.
 	  </p><br>
-	  <h2 class="poem-title">Számadás</h2>
+	  <h2 class="poem-title" id="vers-14">Számadás</h2>
 	  <p class="vers">
 	    Csak vagyok, ami vagyok.<br>Egy szürke senki, aki nem több másnál.<br>Néha nehéz bevallani, de a<br>legjobb egy másikon segíteni<br>tudó szürke senkinek lenni.<br>
 		<br>Hogyne, jártam iskolákba, százba is.<br>Én nem tudnék hamis bróker lenni,<br>s tán csalni se. Ez a veszted -<br>mondják mások. S lehet, hogy igazuk van.<br>De az ember mit csináljon hetven felé?
@@ -239,33 +263,33 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  <div class="leftcol"><picture><source srcset="images/avif/mvers_illu9.avif" type="image/avif"><img src="images/mvers_illu9.jpg" alt="Szabó Ernő illusztrációja a Majdnem vers kötetből – 9. kép" loading="lazy" class="illu-half" width="1357" height="2949" decoding="async"></picture></div>
 
 	  <div class="rightcol">
-	  <h2 class="poem-title">A világ</h2>
+	  <h2 class="poem-title" id="vers-15">A világ</h2>
 	  <p class="vers">
 	    Vak vagyok, hogy nem<br>látom az igazságot?<br>A demokráciában négy<br>évente kötelező a vakság.<br>
 		<br>Amíg nincs hatalmon,<br>igaza van. Négy év múlva<br>ő a hazug. Aztán elölről.<br>Közben szülünk, temetünk,<br>felnövünk, kiöregszünk.<br>
 		<br>Megy az idő, az örök.<br>Valaki egyszer talán megéri,<br>hogy a világ Igaz!<br>Eddig még nem sikerült,<br>de hátha!
 	  </p><br>
-	  <h2 class="poem-title">Csak te vagy</h2>
+	  <h2 class="poem-title" id="vers-16">Csak te vagy</h2>
 	  <p class="vers">
 	    Látom a szemed.<br>Látod a szemem?<br>Hallom a szavad.<br>Hallod a szavam?<br>Tiéd a szívem.<br>Enyém a szíved?
 		</p><br>
-		<h2 class="poem-title">Bordal</h2>
+		<h2 class="poem-title" id="vers-17">Bordal</h2>
 	  <p class="vers">
 		Derűre, borúra inni kell.<br>Jókedvre, bánatra inni kell.<br>Mikor, kivel, mennyit?<br>Tudod a választ?<br>Ha nem, gyakorold!<br>A nap ajándékát köszönd meg egy korttyal,<br>hogy másnap is legyen<br>mire innod valakivel, valamiért.
 	  </p>
 	  </div>
 
 	  <div class="leftcol">
-	  <h2 class="poem-title">Mi ez a táj</h2>
+	  <h2 class="poem-title" id="vers-18">Mi ez a táj</h2>
 	  <p class="vers">
 	    Nekem a versírást az éj<br>borította be. Egy-két sugár, ha elért.<br>Most meg itt a papír, ceruza.<br>Lehet, hogy Te vagy a múzsa?<br>No, akkor hozd a fülemülét,<br>a lányt, a szerelmet, a dalt.<br>
 		<br>Énekelhetnék a vad óceánról,<br>a lágy tengerekről, a sziklás<br>hegyekről, de csak a sajátomat,<br>a szombathelyi Gyöngyös és Perint patakot,<br>a szekszárdi Gemenci-erdőt tudom<br>szívemből neked megsúgni.
 	  </p><br>
-	  <h2 class="poem-title">Ínyenc Klub</h2>
+	  <h2 class="poem-title" id="vers-19">Ínyenc Klub</h2>
 	  <p class="vers">
 		Enni, inni jöttünk ide?<br>Ezért is, de elsősorban<br>azért, hogy együtt legyünk.<br>Jóban, rosszban, örömben.<br>Élvezd az életet, megéri!<br>Nem kell ma gond, bú,<br>elég az utolsó pohár aszú.
 	  </p><br>
-	  <h2 class="poem-title">Színek</h2>
+	  <h2 class="poem-title" id="vers-20">Színek</h2>
 	  <p class="vers">
 	    fekete a gond<br>fekete a bánat<br>fehér a szíved<br>fehér a szavad<br>vörös a szerelem<br>vörös a magányom<br>sárga az irigység<br>sárga a hiányod<br>zöld az erdő<br>zöld a rét<br>kék az ég<br>kék a remény
 	  </p>
@@ -275,11 +299,11 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 	  <div class="leftcol"><picture><source srcset="images/avif/mvers_illu11.avif" type="image/avif"><img src="images/mvers_illu11.jpg" alt="Szabó Ernő illusztrációja a Majdnem vers kötetből – 11. kép" loading="lazy" class="illu-half" width="1256" height="2993" decoding="async"></picture></div>
 
 	  <div class="rightcol">
-	  <h2 class="poem-title">Álmodozás</h2>
+	  <h2 class="poem-title" id="vers-21">Álmodozás</h2>
 	  <p class="vers">
 	    Én ifjú költő leszek,<br>gondoltam magamban én,<br>De túl öreg vagyok,<br>hogy a nyakamba rímeket vegyek,<br>Ezért itt a vég a versírás peremén.<br>Jó volt e döntés?<br>Nem tudom még.<br>Másoknak mindenesetre<br>nem árt, ennyi elég.
 	  </p><br>
-	  <h2 class="poem-title">Kérdés</h2>
+	  <h2 class="poem-title" id="vers-22">Kérdés</h2>
 	  <p class="vers">
 	    Ki vagyok én? Kérdezem<br>magamtól. Válasz nincs,<br>csak tőlem.<br>Elég ez? Ugye nem?!<br>Kevés vagy, bár sok lehettél<br>volna. De már csak a volna<br>a sok, nekem.  
 	  </p>
