@@ -4,16 +4,57 @@ description: Archív televíziós felvételek Szabó Ernőről, az Ínyenc Klubr
 canonical: https://www.boresecset.hu/media.html
 -->
 
-<main>
-    <h1 class="page-title">Média</h1>
-    <div class="grid-container" id="tworows-container">
-    <div>
-      <p><iframe src="https://www.youtube.com/embed/scHutV0-Mpw" title="Ínyenc Klub – MTV Pécsi Körzeti Stúdió (1997.11.19.)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></p>
-      <p>Ínyenc Klub<br>Dél-dunántúli Körzeti Magazin<br>MTV Pécsi Körzeti Stúdió (1997.11.19.)<br><a href="https://www.youtube.com/watch?v=scHutV0-Mpw" target="_blank" rel="noopener">Megtekintés a YouTube-on</a></p>
-    </div>
-    <div>
-      <p><iframe src="https://www.youtube.com/embed/2AZBlcv-uu4" title="VI. Nemzetközi Szakácsverseny – Nagyszakácsi (1998.08.05.)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></p>
-      <p>VI. Nemzetközi Szakácsverseny - Nagyszakácsi<br>Körzeti magazin<br>MTV Pécsi Körzeti Stúdió (1998.08.05.)<br><a href="https://www.youtube.com/watch?v=2AZBlcv-uu4" target="_blank" rel="noopener">Megtekintés a YouTube-on</a></p>
-    </div>
+<main class="media-page">
+  <h1 class="page-title">Média</h1>
+  <p class="page-intro">Archív televíziós felvételek a Tolna Megyei Ínyenc Klubról és gasztronómiai rendezvényekről.</p>
+
+  <div class="grid-container media-grid" id="tworows-container">
+    <article class="video-card">
+      <div class="yt-facade" data-video-id="scHutV0-Mpw" data-title="Ínyenc Klub – MTV Pécsi Körzeti Stúdió (1997.11.19.)">
+        <img src="https://i.ytimg.com/vi/scHutV0-Mpw/hqdefault.jpg" alt="Ínyenc Klub – MTV Pécsi Körzeti Stúdió előnézeti kép" width="480" height="360" loading="lazy" decoding="async">
+        <button type="button" class="yt-play-btn" aria-label="Videó lejátszása: Ínyenc Klub (1997)">
+          <span class="yt-play-icon" aria-hidden="true">&#9654;</span>
+        </button>
+      </div>
+      <div class="video-info">
+        <h2>Ínyenc Klub</h2>
+        <p>Dél-dunántúli Körzeti Magazin · MTV Pécsi Körzeti Stúdió (1997.11.19.)</p>
+        <a class="yt-ext-link" href="https://www.youtube.com/watch?v=scHutV0-Mpw" target="_blank" rel="noopener">Megtekintés a YouTube-on ↗</a>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="yt-facade" data-video-id="2AZBlcv-uu4" data-title="VI. Nemzetközi Szakácsverseny – Nagyszakácsi (1998.08.05.)">
+        <img src="https://i.ytimg.com/vi/2AZBlcv-uu4/hqdefault.jpg" alt="VI. Nemzetközi Szakácsverseny – Nagyszakácsi előnézeti kép" width="480" height="360" loading="lazy" decoding="async">
+        <button type="button" class="yt-play-btn" aria-label="Videó lejátszása: VI. Nemzetközi Szakácsverseny (1998)">
+          <span class="yt-play-icon" aria-hidden="true">&#9654;</span>
+        </button>
+      </div>
+      <div class="video-info">
+        <h2>VI. Nemzetközi Szakácsverseny – Nagyszakácsi</h2>
+        <p>Körzeti magazin · MTV Pécsi Körzeti Stúdió (1998.08.05.)</p>
+        <a class="yt-ext-link" href="https://www.youtube.com/watch?v=2AZBlcv-uu4" target="_blank" rel="noopener">Megtekintés a YouTube-on ↗</a>
+      </div>
+    </article>
   </div>
-  </main>
+</main>
+
+<script>
+  (() => {
+    document.querySelectorAll('.yt-facade').forEach((el) => {
+      const btn = el.querySelector('.yt-play-btn');
+      const loadEmbed = () => {
+        const id = el.dataset.videoId;
+        const title = el.dataset.title || 'YouTube videó';
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube.com/embed/${id}?autoplay=1`;
+        iframe.title = title;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.allowFullscreen = true;
+        el.replaceChildren(iframe);
+      };
+      btn?.addEventListener('click', loadEmbed);
+    });
+  })();
+</script>
