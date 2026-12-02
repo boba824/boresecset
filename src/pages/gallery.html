@@ -1,0 +1,85 @@
+<!--
+title: Galéria – Szabó Ernő festményei | Bor, ecset és fakanál
+description: Válogatás Szabó Ernő festményeiből és képzőművészeti munkáiból.
+canonical: https://www.boresecset.hu/gallery.html
+-->
+
+<main>
+    <h1 class="page-title">Szabó Ernő festményei</h1>
+    <div class="grid-container" id="gallery-container">
+    <div class="gallery">
+      <a target="_blank" rel="noopener" href="images/gallery/BEF_painting_4.jpg">
+      <picture><source srcset="images/avif/gallery/BEF_painting_4.avif" type="image/avif"><img src="images/gallery/BEF_painting_4.jpg" alt="Szabó Ernő festménye egy boltíves, régi épületről" loading="lazy" width="2478" height="1493" decoding="async"></picture>
+      </a>
+    </div>
+    <div class="gallery">
+      <a target="_blank" rel="noopener" href="images/gallery/BEF_painting_5.jpg">
+      <picture><source srcset="images/avif/gallery/BEF_painting_5.avif" type="image/avif"><img src="images/gallery/BEF_painting_5.jpg" alt="Szabó Ernő téli tájképe házakkal és fákkal" loading="lazy" width="1604" height="1141" decoding="async"></picture>
+      </a>
+    </div>
+    <div class="gallery">
+      <a target="_blank" rel="noopener" href="images/gallery/BEF_painting_2.jpg">
+      <picture><source srcset="images/avif/gallery/BEF_painting_2.avif" type="image/avif"><img src="images/gallery/BEF_painting_2.jpg" alt="Szabó Ernő rajza egy alvó gyermekről" loading="lazy" width="1775" height="2032" decoding="async"></picture>
+      </a>
+      <div class="desc">Készült: 1974.08.20.</div>
+    </div>
+    <div class="gallery">
+      <a target="_blank" rel="noopener" href="images/gallery/BEF_painting_1.jpg">
+      <picture><source srcset="images/avif/gallery/BEF_painting_1.avif" type="image/avif"><img src="images/gallery/BEF_painting_1.jpg" alt="Szabó Ernő festménye egy püspökről templom előtt" loading="lazy" width="1836" height="2618" decoding="async"></picture>
+      </a>
+    </div>
+    <div class="gallery">
+      <a target="_blank" rel="noopener" href="images/gallery/BEF_painting_3.jpg">
+      <picture><source srcset="images/avif/gallery/BEF_painting_3.avif" type="image/avif"><img src="images/gallery/BEF_painting_3.jpg" alt="Szabó Ernő női portréfestménye" loading="lazy" width="1482" height="2284" decoding="async"></picture>
+      </a>
+    </div>
+    <div class="gallery">
+      <a target="_blank" rel="noopener" href="images/gallery/BEF_painting_6.jpg">
+      <picture><source srcset="images/avif/gallery/BEF_painting_6.avif" type="image/avif"><img src="images/gallery/BEF_painting_6.jpg" alt="Szabó Ernő férfiportréja kék háttér előtt" loading="lazy" width="1202" height="1802" decoding="async"></picture>
+      </a>
+    </div>
+    <div class="gallery">
+      <a target="_blank" rel="noopener" href="images/gallery/BEF_painting_7.jpg">
+      <picture><source srcset="images/avif/gallery/BEF_painting_7.avif" type="image/avif"><img src="images/gallery/BEF_painting_7.jpg" alt="Szabó Ernő absztrakt festménye geometrikus formákkal" loading="lazy" width="1687" height="2418" decoding="async"></picture>
+      </a>
+    </div>
+    </div>
+  </main>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Képnagyító">
+    <button type="button" class="lightbox-close" aria-label="Bezárás">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <script>
+    (() => {
+      const dialog = document.getElementById('lightbox');
+      const fullImg = document.getElementById('lightbox-img');
+      const caption = document.getElementById('lightbox-caption');
+      const closeBtn = dialog?.querySelector('.lightbox-close');
+      if (!dialog || !dialog.showModal) return;
+
+      document.querySelectorAll('#gallery-container .gallery a').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const thumb = link.querySelector('img');
+          const desc = link.parentElement.querySelector('.desc');
+          fullImg.src = link.href;
+          fullImg.alt = thumb ? thumb.alt : '';
+          caption.textContent = desc ? desc.textContent : (thumb ? thumb.alt : '');
+          dialog.showModal();
+        });
+      });
+
+      closeBtn.addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (e) => {
+        if (e.target === dialog) dialog.close();
+      });
+      dialog.addEventListener('close', () => {
+        fullImg.src = '';
+      });
+    })();
+  </script>
